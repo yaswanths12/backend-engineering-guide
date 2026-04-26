@@ -1,0 +1,59 @@
+Backend Engineering from First Principles — License
+=====================================================
+
+This repository contains two kinds of material under two licenses:
+
+1. Prose, diagrams, and explanatory text in the Markdown files are licensed
+   under the Creative Commons Attribution 4.0 International License
+   (CC BY 4.0). You are free to share, adapt, translate, and teach from this
+   material for any purpose, including commercially, so long as you give
+   appropriate credit and indicate if changes were made.
+
+   Recommended attribution:
+
+     "Based on Backend Engineering from First Principles by Yaswanth Prathipati,
+      licensed under CC BY 4.0."
+
+   Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+   Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+2. Code snippets embedded in the Markdown files — individual examples
+   illustrating a technique — are additionally released under the MIT License
+   below, so you can copy them into your own projects without CC BY's
+   attribution requirement creating friction.
+
+
+MIT License (code snippets)
+---------------------------
+
+Copyright (c) 2026 Yaswanth Prathipati
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in
+all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
+THE SOFTWARE.
+
+
+Notes on use
+------------
+
+- Quoting a paragraph or two in a blog post, talk, or course: just credit.
+- Translating the whole guide into another language: go ahead; credit and
+  link back.
+- Forking to fix typos or add clarifications: please open a PR first.
+- Using a code snippet in your own project: no credit needed (MIT).
+- Selling the exact text verbatim as "your" book: not allowed — CC BY 4.0
+  requires you keep attribution.
